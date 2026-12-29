@@ -1,0 +1,7 @@
+# 本仓库只收录顶层 Markdown 文档，代码案例 / 工程目录不入库
+/OpenMontage/
+/stickman-demo/
+
+# 系统与依赖缓存
+.DS_Store
+node_modules/
